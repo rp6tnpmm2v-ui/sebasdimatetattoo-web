@@ -113,6 +113,12 @@ body{background:#101010;color:var(--fg)}.head{height:80px}.logo{white-space:nowr
 @media(max-width:700px){.hero-socials{max-width:100%;margin-top:22px;gap:7px}.hero .hero-socials .social-button{min-height:45px;padding:10px 5px;font-size:12px;gap:5px}.hero .hero-socials .link-icon{width:16px;height:16px;flex-basis:16px}.hero .actions{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);max-width:100%;margin-top:9px;gap:7px}.hero .actions .btn,.hero .actions .outline,.hero .actions .outline:last-child{grid-column:auto;min-height:48px;padding:11px 8px;flex:none;font-size:12px}#sobre-mi{padding:0 0 42px}#sobre-mi .about{grid-template-columns:minmax(0,1fr);gap:0}#sobre-mi .artist-portrait{width:100%;max-width:540px;justify-self:center}#sobre-mi .artist-bio{padding:36px 0 12px;max-width:none}#sobre-mi .artist-bio p:last-child{margin-bottom:0}}
 @media(max-width:350px){.hero .hero-socials .social-button{font-size:11px;gap:4px;padding:9px 3px}.hero .hero-socials .link-icon{width:14px;height:14px;flex-basis:14px}.hero .actions .btn,.hero .actions .outline{font-size:11px;padding:11px 5px;flex-basis:auto}}
 
+
+/* v6.6 — lema en mayúsculas, escala equilibrada */
+.hero #hero-title{font-size:clamp(37px,3.55vw,52px);font-weight:700;line-height:1.13;letter-spacing:-.035em;text-transform:uppercase;text-wrap:normal;margin:0 0 23px}
+.hero #hero-title span{display:block;color:#dedede}
+@media(max-width:900px){.hero #hero-title{font-size:clamp(31px,4.2vw,40px)}}
+@media(max-width:700px){.hero #hero-title{font-size:clamp(28px,6.6vw,39px);line-height:1.16;margin-bottom:18px}}
 </style>
 </head>
 <body>
